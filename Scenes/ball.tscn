@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bkgsgplmdrdk4"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_25osk"]
+
+[node name="Ball" type="CharacterBody2D" unique_id=199596709]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=127549246]
+position = Vector2(162, 74)
+shape = SubResource("CircleShape2D_25osk")
