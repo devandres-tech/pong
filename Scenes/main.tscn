@@ -1,3 +1,30 @@
 [gd_scene format=3 uid="uid://ceu771rqxpk0b"]
 
+[ext_resource type="PackedScene" uid="uid://bkgsgplmdrdk4" path="res://Scenes/ball.tscn" id="1_jjgbg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_as38o"]
+size = Vector2(800, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d4cbq"]
+size = Vector2(800, 20)
+
 [node name="Main" type="Node2D" unique_id=214611931]
+
+[node name="Boundaries" type="Node2D" parent="." unique_id=1027304248]
+metadata/_edit_lock_ = true
+metadata/_edit_group_ = true
+
+[node name="TopBoundary" type="StaticBody2D" parent="Boundaries" unique_id=944002128]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boundaries/TopBoundary" unique_id=1065692428]
+position = Vector2(399.34375, 10)
+shape = SubResource("RectangleShape2D_as38o")
+
+[node name="BottomBoundary" type="StaticBody2D" parent="Boundaries" unique_id=1172599195]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boundaries/BottomBoundary" unique_id=531993701]
+position = Vector2(399, 440)
+shape = SubResource("RectangleShape2D_d4cbq")
+
+[node name="Ball" parent="." unique_id=199596709 instance=ExtResource("1_jjgbg")]
+position = Vector2(226, 165)
