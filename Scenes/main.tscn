@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ceu771rqxpk0b"]
 
 [ext_resource type="PackedScene" uid="uid://bkgsgplmdrdk4" path="res://Scenes/ball.tscn" id="1_jjgbg"]
+[ext_resource type="PackedScene" uid="uid://bkadht57160lf" path="res://Scenes/paddle.tscn" id="2_bo1nx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_as38o"]
 size = Vector2(800, 20)
@@ -32,3 +33,6 @@ position = Vector2(402, 214)
 [node name="CenterLine" type="Node2D" parent="." unique_id=1075029395]
 
 [node name="Marker2D" type="Marker2D" parent="CenterLine" unique_id=2099524009]
+
+[node name="Paddle" parent="." unique_id=1278552243 instance=ExtResource("2_bo1nx")]
+position = Vector2(28, 199)
