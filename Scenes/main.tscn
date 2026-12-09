@@ -13,6 +13,14 @@ size = Vector2(800, 20)
 [node name="Main" type="Node2D" unique_id=214611931]
 script = ExtResource("1_8gbba")
 
+[node name="Player1" parent="." unique_id=1528672876 instance=ExtResource("2_bo1nx")]
+position = Vector2(28, 199)
+
+[node name="Player2" parent="." unique_id=1278552243 instance=ExtResource("2_bo1nx")]
+position = Vector2(770, 225)
+up_action = "p2_up"
+down_action = "p2_down"
+
 [node name="Boundaries" type="Node2D" parent="." unique_id=1027304248]
 metadata/_edit_lock_ = true
 metadata/_edit_group_ = true
@@ -36,6 +44,3 @@ position = Vector2(400, 225)
 position = Vector2(400, 225)
 
 [node name="BallSpawnMarker2D" type="Marker2D" parent="CenterLine" unique_id=2099524009]
-
-[node name="Paddle" parent="." unique_id=1278552243 instance=ExtResource("2_bo1nx")]
-position = Vector2(28, 199)
