@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://ceu771rqxpk0b"]
 
+[ext_resource type="Script" uid="uid://jrjectm2vb7w" path="res://Scripts/main.gd" id="1_8gbba"]
 [ext_resource type="PackedScene" uid="uid://bkgsgplmdrdk4" path="res://Scenes/ball.tscn" id="1_jjgbg"]
 [ext_resource type="PackedScene" uid="uid://bkadht57160lf" path="res://Scenes/paddle.tscn" id="2_bo1nx"]
 
@@ -10,6 +11,7 @@ size = Vector2(800, 20)
 size = Vector2(800, 20)
 
 [node name="Main" type="Node2D" unique_id=214611931]
+script = ExtResource("1_8gbba")
 
 [node name="Boundaries" type="Node2D" parent="." unique_id=1027304248]
 metadata/_edit_lock_ = true
@@ -28,11 +30,12 @@ position = Vector2(399, 440)
 shape = SubResource("RectangleShape2D_d4cbq")
 
 [node name="Ball" parent="." unique_id=199596709 instance=ExtResource("1_jjgbg")]
-position = Vector2(402, 214)
+position = Vector2(400, 225)
 
 [node name="CenterLine" type="Node2D" parent="." unique_id=1075029395]
+position = Vector2(400, 225)
 
-[node name="Marker2D" type="Marker2D" parent="CenterLine" unique_id=2099524009]
+[node name="BallSpawnMarker2D" type="Marker2D" parent="CenterLine" unique_id=2099524009]
 
 [node name="Paddle" parent="." unique_id=1278552243 instance=ExtResource("2_bo1nx")]
 position = Vector2(28, 199)
