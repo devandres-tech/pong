@@ -27,4 +27,8 @@ position = Vector2(399, 440)
 shape = SubResource("RectangleShape2D_d4cbq")
 
 [node name="Ball" parent="." unique_id=199596709 instance=ExtResource("1_jjgbg")]
-position = Vector2(226, 165)
+position = Vector2(402, 214)
+
+[node name="CenterLine" type="Node2D" parent="." unique_id=1075029395]
+
+[node name="Marker2D" type="Marker2D" parent="CenterLine" unique_id=2099524009]

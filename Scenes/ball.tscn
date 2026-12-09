@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bkgsgplmdrdk4"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_25osk"]
+radius = 13.0
 
 [node name="Ball" type="CharacterBody2D" unique_id=199596709]
 
