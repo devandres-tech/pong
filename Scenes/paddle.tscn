@@ -6,6 +6,7 @@
 size = Vector2(12, 70)
 
 [node name="Paddle" type="CharacterBody2D" unique_id=1278552243 groups=["paddles"]]
+collision_layer = 2
 motion_mode = 1
 script = ExtResource("1_nxw3c")
 
